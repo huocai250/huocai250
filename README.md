@@ -47,11 +47,12 @@
   <img src="https://skillicons.dev/icons?i=py,go,ts,java,cpp,bash,nextjs,react,android,flutter,postgres,docker,linux,git&theme=dark" alt="skills" />
 </p>
 
+
 ## 数据
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=huocai250&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats" height="165" />
+<img src="https://github-readme-stats.vercel.app/api?username=huocai250&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117" alt="GitHub stats" height="165" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=huocai250&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages" height="165" />
 
 <img src="https://streak-stats.demolab.com?user=huocai250&theme=tokyonight&hide_border=true&background=0d1117" alt="streak" height="165" />
