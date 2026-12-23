@@ -28,7 +28,6 @@
 | [Cisco-Packet-Tracer-Chinese](https://github.com/huocai250/Cisco-Packet-Tracer-Chinese) | Packet Tracer 9.0.1 简体中文汉化包，含可复现翻译流水线 | ⭐ 12 |
 | [apkhook520](https://github.com/huocai250/apkhook520) | APK 载荷注入工具，支持 Android 5.0–17 | ⭐ 6 |
 | [ARTEX-Next](https://github.com/huocai250/ARTEX-Next) | AI 驱动的授权安全测试与内网评估平台（开发中） | 🔨 |
-| [ARTEX-Pro](https://github.com/huocai250/ARTEX-Pro) | AI 自主渗透系统独立修改版，开放执行链 + Kali 工具链 | |
 | [mcp-hands](https://github.com/huocai250/mcp-hands) | 给手机端人设接上电脑的 335 个 MCP 工具 | |
 | [Scan](https://github.com/huocai250/Scan) | 懒人式黑客工具箱 | |
 | [Two-factor-verification](https://github.com/huocai250/Two-factor-verification) | 二要素验证工具 | |
