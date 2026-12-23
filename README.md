@@ -70,6 +70,12 @@
 
 </div>
 
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/huocai250/huocai250/output-3d/profile-night-rainbow.svg" alt="3D contributions" width="95%" />
+
+</div>
+
 ## 数据
 
 <div align="center">
