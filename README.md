@@ -33,6 +33,17 @@
 | [Two-factor-verification](https://github.com/huocai250/Two-factor-verification) | 二要素验证工具 | |
 | [Arpspoof](https://github.com/huocai250/Arpspoof) | ARP 欺骗工具，我的起点 | |
 
+
+<div align="center">
+
+<a href="https://github.com/huocai250/Webscanner"><img src="https://github-readme-stats.vercel.app/api/pin/?username=huocai250&repo=Webscanner&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Webscanner" /></a>
+<a href="https://github.com/huocai250/Cisco-Packet-Tracer-Chinese"><img src="https://github-readme-stats.vercel.app/api/pin/?username=huocai250&repo=Cisco-Packet-Tracer-Chinese&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Cisco Chinese" /></a>
+
+<a href="https://github.com/huocai250/apkhook520"><img src="https://github-readme-stats.vercel.app/api/pin/?username=huocai250&repo=apkhook520&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="apkhook520" /></a>
+<a href="https://github.com/huocai250/ARTEX-Next"><img src="https://github-readme-stats.vercel.app/api/pin/?username=huocai250&repo=ARTEX-Next&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="ARTEX-Next" /></a>
+
+</div>
+
 ## 我在关注
 
 - 🤖 **AI Agent 与工具调用**：让模型真干活，而不是演示
@@ -72,6 +83,13 @@
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=huocai250&theme=tokyonight" alt="repos per language" height="165" />
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=huocai250&theme=tokyonight" alt="productive time" height="165" />
+
+</div>
+
+
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="quote" />
 
 </div>
 
