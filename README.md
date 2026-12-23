@@ -1,12 +1,13 @@
 <div align="center">
 
-# 你好，我是火柴
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=%E7%81%AB%E6%9F%B4%20%C2%B7%20huocai250&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=%E5%AE%89%E5%85%A8%E5%B7%A5%E5%85%B7%E4%BD%9C%E8%80%85%20%C2%B7%20AI%20Agent%20%E5%AE%9E%E8%B7%B5%E8%80%85&descAlignY=58&descSize=16" alt="header" width="100%" />
 
-安全工具作者 · 喜欢把想法做成能跑的东西
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=%E5%8F%91%E7%8E%B0%E4%B8%80%E4%B8%AA%E7%9C%9F%E5%AE%9E%E9%97%AE%E9%A2%98%EF%BC%8C%E5%86%99%E4%B8%80%E4%B8%AA%E8%83%BD%E7%94%A8%E7%9A%84%E5%B7%A5%E5%85%B7%EF%BC%8C%E5%BC%80%E6%BA%90%E5%87%BA%E6%9D%A5;AI+%E8%B4%9F%E8%B4%A3%E6%83%B3%E5%92%8C%E5%81%9A%EF%BC%8C%E8%A7%84%E5%88%99%E8%B4%9F%E8%B4%A3%E6%8B%A6%E5%92%8C%E8%AE%B0%EF%BC%8C%E4%BA%BA%E8%B4%9F%E8%B4%A3%E6%89%B9;%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4%E5%86%85%E6%B5%8B%E8%AF%95+%C2%B7+%E7%BB%93%E8%AE%BA%E8%A6%81%E6%9C%89%E8%AF%81%E6%8D%AE+%C2%B7+%E4%B8%8D%E7%BC%96%E9%80%A0" alt="typing" />
 
 <p>
-  <a href="mailto:huocaijiasuo@gmail.com"><img src="https://img.shields.io/badge/Gmail-huocaijiasuo%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" /></a>
-  <a href="https://t.me/huocaijiasuo"><img src="https://img.shields.io/badge/Telegram-%40huocaijiasuo-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="mailto:huocaijiasuo@gmail.com"><img src="https://img.shields.io/badge/Gmail-huocaijiasuo%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://t.me/huocaijiasuo"><img src="https://img.shields.io/badge/Telegram-%40huocaijiasuo-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <img src="https://komarev.com/ghpvc/?username=huocai250&style=for-the-badge&color=2c5364" alt="views" />
 </p>
 
 </div>
@@ -15,7 +16,7 @@
 
 ## 关于我
 
-我做安全工具，也折腾 AI。从 2024 年的 ARP 欺骗小工具、二要素验证，到全功能 Web 漏洞扫描器，再到现在把大模型接进安全评估流程——路线一直没变：**发现一个真实问题，写一个能用的工具，开源出来。**
+我做安全工具，也折腾 AI。从 2024 年的 ARP 欺骗小工具、二要素验证，到 50 星的全功能 Web 漏洞扫描器，再到现在把大模型接进安全评估流程——路线一直没变：**发现一个真实问题，写一个能用的工具，开源出来。**
 
 最近在研究 AI Agent 怎么真正干活：不只是聊天，而是自己规划、自己调工具、自己验证结果，同时把授权边界写进代码里，不靠模型自觉。
 
@@ -35,42 +36,33 @@
 
 ## 我在关注
 
-- 🤖 AI Agent 与工具调用：让模型真干活，而不是演示
-- 🛡️ 授权安全测试自动化：攻击面分析、参谋规划、续跳验证
-- 🔧 把复杂流程做成一键工具：汉化流水线、一键安装器、工具箱
-- 📱 Android 与移动安全
+- 🤖 **AI Agent 与工具调用**：让模型真干活，而不是演示
+- 🛡️ **授权安全测试自动化**：攻击面分析、参谋规划、续跳验证
+- 🔧 **把复杂流程做成一键工具**：汉化流水线、一键安装器、工具箱
+- 📱 **Android 与移动安全**
 
 ## 技术栈
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C/C++" />
-  <img src="https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Shell" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,go,ts,java,cpp,bash,nextjs,react,android,flutter,postgres,docker,linux,git&theme=dark" alt="skills" />
 </p>
 
 ## 数据
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=huocai250&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=huocai250&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165" />
+<img src="https://github-readme-stats.vercel.app/api?username=huocai250&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=huocai250&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages" height="165" />
+
+<img src="https://streak-stats.demolab.com?user=huocai250&theme=tokyonight&hide_border=true&background=0d1117" alt="streak" height="165" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=huocai250&theme=tokyo-night&hide_border=true&bg_color=0d1117" alt="activity" width="95%" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=huocai250&theme=tokyonight&no-frame=true&column=7" alt="trophy" />
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=90&section=footer" alt="footer" width="100%" />
 
 <div align="center">
 
