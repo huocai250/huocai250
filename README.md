@@ -56,9 +56,10 @@
 
 <img src="https://streak-stats.demolab.com?user=huocai250&theme=tokyonight&hide_border=true&background=0d1117" alt="streak" height="165" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=huocai250&theme=tokyo-night&hide_border=true&bg_color=0d1117" alt="activity" width="95%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=huocai250&theme=tokyonight" alt="profile details" width="95%" />
 
-<img src="https://github-profile-trophy.vercel.app/?username=huocai250&theme=tokyonight&no-frame=true&column=7" alt="trophy" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=huocai250&theme=tokyonight" alt="repos per language" height="165" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=huocai250&theme=tokyonight" alt="productive time" height="165" />
 
 </div>
 
