@@ -33,12 +33,6 @@
 | [Two-factor-verification](https://github.com/huocai250/Two-factor-verification) | 二要素验证工具 | |
 | [Arpspoof](https://github.com/huocai250/Arpspoof) | ARP 欺骗工具，我的起点 | |
 
-<div align="center">
-
-<a href="https://github.com/huocai250/Webscanner"><img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=huocai250&repo=Webscanner&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Webscanner" /></a>
-<a href="https://github.com/huocai250/ARTEX-NEXT"><img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=huocai250&repo=ARTEX-NEXT&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="ARTEX-NEXT" /></a>
-
-</div>
 
 ## 我在关注
 
@@ -58,8 +52,6 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=huocai250&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats" height="165" />
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=huocai250&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages" height="165" />
 
 <img src="https://streak-stats.demolab.com?user=huocai250&theme=tokyonight&hide_border=true&background=0d1117" alt="streak" height="165" />
 
