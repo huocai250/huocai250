@@ -24,8 +24,10 @@
 
 | 项目 | 是什么 | |
 |---|---|---|
-| [Webscanner](https://github.com/huocai250/Webscanner) | 全功能 Web 漏洞扫描工具，v14.6.0 · 90 个模块 · 8595 个 PoC 模板 | ![stars](https://img.shields.io/github/stars/huocai250/Webscanner?style=flat-square&color=2c5364) |
-| [ARTEX-NEXT](https://github.com/huocai250/ARTEX-NEXT) | AI 驱动的授权安全测试与内网评估平台 | ![stars](https://img.shields.io/github/stars/huocai250/ARTEX-NEXT?style=flat-square&color=2c5364) |
+| [Webscanner](https://github.com/huocai250/Webscanner) | 全功能 Web 漏洞扫描工具，v14.7.0 · 90 个模块 · 11862 个 PoC 模板 | ![stars](https://img.shields.io/github/stars/huocai250/Webscanner?style=flat-square&color=2c5364) |
+| [ARTEX-NEXT](https://github.com/huocai250/ARTEX-NEXT) | AI 驱动的授权安全测试与内网评估平台，v1.2.0 | ![stars](https://img.shields.io/github/stars/huocai250/ARTEX-NEXT?style=flat-square&color=2c5364) |
+| [ctf-toolbox](https://github.com/huocai250/ctf-toolbox) | CTF 全能工具，v1.0.0 · CLI + GUI 双模式，编解码 / RSA 攻击 / AES / 文件取证 / 速查 43+ 功能 | ![stars](https://img.shields.io/github/stars/huocai250/ctf-toolbox?style=flat-square&color=2c5364) |
+| [个人博客](https://huocai250.github.io/huocai_web/) | 安全实操、CVE 解读、靶场复盘与学习路线 | |
 | [Cisco-Packet-Tracer-Chinese](https://github.com/huocai250/Cisco-Packet-Tracer-Chinese) | Packet Tracer 9.0.1 简体中文汉化包，含可复现翻译流水线 | ![stars](https://img.shields.io/github/stars/huocai250/Cisco-Packet-Tracer-Chinese?style=flat-square&color=2c5364) |
 | [apkhook520](https://github.com/huocai250/apkhook520) | APK 载荷注入工具，支持 Android 5.0–17 | ![stars](https://img.shields.io/github/stars/huocai250/apkhook520?style=flat-square&color=2c5364) |
 | [mcp-hands](https://github.com/huocai250/mcp-hands) | 给手机端人设接上电脑的 MCP 工具集 | |
