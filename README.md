@@ -18,7 +18,7 @@
 
 我是**火柴**，做网络安全与渗透测试，也写安全工具。从 2024 年的 ARP 欺骗小工具、二要素验证，到全功能 Web 漏洞扫描器 Webscanner，再到 AI 驱动的安全评估平台——路线一直没变：**发现一个真实问题，写一个能用的工具，开源出来。**
 
-也在持续输出内容：[个人博客](https://huocai250.github.io/huocai_web/)分享 EduSRC、漏洞挖掘、安全工具实操与渗透技巧；番茄小说写东方仙侠《全宗都欠我人情，我靠收账成仙》。
+也在持续输出内容：[个人博客](https://huocai250.github.io/huocai_web/)分享 EduSRC、漏洞挖掘、安全工具实操与渗透技巧。同时给开源项目提 PR 修真实 bug，已合并进 sqlmap、nuclei、katana、InstallerX-Revived。
 
 ## 代表作
 
@@ -36,13 +36,23 @@
 | [Arpspoof](https://github.com/huocai250/Arpspoof) | ARP 欺骗工具，我的起点 | |
 
 
+## 开源贡献
+
+给上游项目修真实 bug，已合并：
+
+- [sqlmap #6217](https://github.com/sqlmapproject/sqlmap/pull/6217) — 附着式 `-H` / `-z` 参数被静默丢弃
+- [nuclei #9250](https://github.com/projectdiscovery/nuclei/pull/9250) — 带密码代理在 verbose 日志里明文泄漏
+- [katana #2450](https://github.com/projectdiscovery/katana/pull/2450) — POST 与 GET 去重 key 碰撞导致漏爬
+- [InstallerX-Revived #981](https://github.com/wxxsfxyzm/InstallerX-Revived/pull/981) — 华为 HarmonyOS 锁定默认安装器不生效
+
 ## 我在关注
 
 - 🛡️ **授权安全测试自动化**：攻击面分析、漏洞检测、证据化报告
 - 🔧 **把复杂流程做成一键工具**：扫描器、汉化流水线、工具箱
 - 🤖 **AI Agent 与工具调用**：让模型真干活，而不是演示
 - 📱 **Android 与移动安全**
-- ✍️ **技术写作**：博客实操教程、小说连载
+- ✍️ **技术写作**：博客实操教程、漏洞原理与防御
+- 🐛 **开源贡献**：只修有真实触发场景的 bug，PR 写清现象、根因、修法与测试
 
 ## 技术栈
 
