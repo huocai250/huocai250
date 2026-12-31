@@ -18,15 +18,15 @@
 
 我是**火柴**，做网络安全与渗透测试，也写安全工具。从 2024 年的 ARP 欺骗小工具、二要素验证，到全功能 Web 漏洞扫描器 Webscanner，再到 AI 驱动的安全评估平台——路线一直没变：**发现一个真实问题，写一个能用的工具，开源出来。**
 
-也在持续输出内容：[个人博客](https://huocai250.github.io/huocai_web/)分享 EduSRC、漏洞挖掘、安全工具实操与渗透技巧。同时给开源项目提 PR 修真实 bug，已合并进 sqlmap、nuclei、katana、InstallerX-Revived。
+也在持续输出内容：[个人博客](https://huocai250.github.io/huocai_web/)分享 EduSRC、漏洞挖掘、安全工具实操与渗透技巧。同时给开源项目提 PR 修真实 bug，累计 103 个 PR、42 个已合并（其中外部上游 38 个），合并进 sqlmap、nuclei、katana、PiliPlus、bdFun、linyu 等项目；Linux 内核 hideep patch 已被维护者接收。
 
 ## 代表作
 
 | 项目 | 是什么 | |
 |---|---|---|
-| [Webscanner](https://github.com/huocai250/Webscanner) | 全功能 Web 漏洞扫描工具，v14.7.0 · 90 个模块 · 11862 个 PoC 模板 | ![stars](https://img.shields.io/github/stars/huocai250/Webscanner?style=flat-square&color=2c5364) |
+| [Webscanner](https://github.com/huocai250/Webscanner) | 全功能 Web 漏洞扫描工具，v14.8.0 · 90 个模块 · 11907 个 PoC 模板 · 支持子域名递归扫描 | ![stars](https://img.shields.io/github/stars/huocai250/Webscanner?style=flat-square&color=2c5364) |
 | [ARTEX-NEXT](https://github.com/huocai250/ARTEX-NEXT) | AI 驱动的授权安全测试与内网评估平台，v1.2.0 | ![stars](https://img.shields.io/github/stars/huocai250/ARTEX-NEXT?style=flat-square&color=2c5364) |
-| [ctf-toolbox](https://github.com/huocai250/ctf-toolbox) | CTF 全能工具，v1.0.0 · CLI + GUI 双模式，编解码 / RSA 攻击 / AES / 文件取证 / 速查 43+ 功能 | ![stars](https://img.shields.io/github/stars/huocai250/ctf-toolbox?style=flat-square&color=2c5364) |
+| [ctf-toolbox](https://github.com/huocai250/ctf-toolbox) | CTF 全能工具，v1.1.0 · CLI + GUI 双模式，编解码 / RSA 攻击 / AES / 文件取证 / 速查 43+ 功能 | ![stars](https://img.shields.io/github/stars/huocai250/ctf-toolbox?style=flat-square&color=2c5364) |
 | [个人博客](https://huocai250.github.io/huocai_web/) | 安全实操、CVE 解读、靶场复盘与学习路线 | |
 | [Cisco-Packet-Tracer-Chinese](https://github.com/huocai250/Cisco-Packet-Tracer-Chinese) | Packet Tracer 9.0.1 简体中文汉化包，含可复现翻译流水线 | ![stars](https://img.shields.io/github/stars/huocai250/Cisco-Packet-Tracer-Chinese?style=flat-square&color=2c5364) |
 | [apkhook520](https://github.com/huocai250/apkhook520) | APK 载荷注入工具，支持 Android 5.0–17 | ![stars](https://img.shields.io/github/stars/huocai250/apkhook520?style=flat-square&color=2c5364) |
@@ -38,12 +38,15 @@
 
 ## 开源贡献
 
-给上游项目修真实 bug，已合并：
+给上游项目修真实 bug：累计提交 103 个 PR，**42 个已合并**（外部上游 38 个 + 自有仓库 4 个），43 个 open，18 个关闭未合并。已合并的外部贡献：
 
-- [sqlmap #6217](https://github.com/sqlmapproject/sqlmap/pull/6217) — 附着式 `-H` / `-z` 参数被静默丢弃
-- [nuclei #9250](https://github.com/projectdiscovery/nuclei/pull/9250) — 带密码代理在 verbose 日志里明文泄漏
-- [katana #2450](https://github.com/projectdiscovery/katana/pull/2450) — POST 与 GET 去重 key 碰撞导致漏爬
-- [InstallerX-Revived #981](https://github.com/wxxsfxyzm/InstallerX-Revived/pull/981) — 华为 HarmonyOS 锁定默认安装器不生效
+- **安全工具**：[sqlmap #6217](https://github.com/sqlmapproject/sqlmap/pull/6217) · [nuclei #9250](https://github.com/projectdiscovery/nuclei/pull/9250) · [katana #2450](https://github.com/projectdiscovery/katana/pull/2450) · [theHarvester #2721](https://github.com/laramies/theHarvester/pull/2721)（dev 分支）
+- **bdFun**（8 个）：[#354](https://github.com/QxTeak/bdFun/pull/354) · [#393 IP 属地](https://github.com/QxTeak/bdFun/pull/393) · [#394 原始粉丝](https://github.com/QxTeak/bdFun/pull/394) · [#395 竖屏清屏](https://github.com/QxTeak/bdFun/pull/395) · [#396 内容声明](https://github.com/QxTeak/bdFun/pull/396) · [#397 评论相对时间](https://github.com/QxTeak/bdFun/pull/397) · [#398 联合投稿](https://github.com/QxTeak/bdFun/pull/398) · [#399 画中画播放/暂停](https://github.com/QxTeak/bdFun/pull/399)
+- **PiliPlus**（6 个）：[#3826](https://github.com/bggRGjQaUbCoE/PiliPlus/pull/3826) · [#3827](https://github.com/bggRGjQaUbCoE/PiliPlus/pull/3827) · [#3828](https://github.com/bggRGjQaUbCoE/PiliPlus/pull/3828) · [#3914](https://github.com/bggRGjQaUbCoE/PiliPlus/pull/3914) · [#3917](https://github.com/bggRGjQaUbCoE/PiliPlus/pull/3917) · [#3918](https://github.com/bggRGjQaUbCoE/PiliPlus/pull/3918)
+- **linyu**（10 个，随 v3.2.4）：[#32](https://github.com/yehu-imei/linyu/pull/32) · [#33](https://github.com/yehu-imei/linyu/pull/33) · [#34](https://github.com/yehu-imei/linyu/pull/34) · [#37](https://github.com/yehu-imei/linyu/pull/37) · [#38](https://github.com/yehu-imei/linyu/pull/38) · [#39](https://github.com/yehu-imei/linyu/pull/39) · [#40](https://github.com/yehu-imei/linyu/pull/40) · [#41](https://github.com/yehu-imei/linyu/pull/41) · [#42](https://github.com/yehu-imei/linyu/pull/42) · [#43](https://github.com/yehu-imei/linyu/pull/43)
+- **TeleVip-Next-LSPosed**（3 个）：[#19](https://github.com/doandat943/TeleVip-Next-LSPosed/pull/19) · [#20](https://github.com/doandat943/TeleVip-Next-LSPosed/pull/20) · [#21](https://github.com/doandat943/TeleVip-Next-LSPosed/pull/21)
+- **其他**：[InstallerX-Revived #981](https://github.com/wxxsfxyzm/InstallerX-Revived/pull/981) · [AntennaPod #9075](https://github.com/AntennaPod/AntennaPod/pull/9075)（develop，3.14 里程碑）· [Animeko #3828](https://github.com/open-ani/animeko/pull/3828) · [BiliPai #1569](https://github.com/jay3-yy/BiliPai/pull/1569) · [FluxDown #1503](https://github.com/zerx-lab/FluxDown/pull/1503) · [zhihu-minus-minus #292](https://github.com/huamurui/zhihu-minus-minus/pull/292) · [XHS_Downloader_Android #69](https://github.com/NEORUAA/XHS_Downloader_Android/pull/69)
+- **Linux 内核**：input/hideep patch 已被维护者 Dmitry Torokhov 接收（Applied），待随 pull 进入主线。
 
 ## 我在关注
 
